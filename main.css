@@ -1,0 +1,1044 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    background-image:url(./images/luca-bravo-198061-unsplash\ 1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+   width: 1,986px;
+   height: 824px;
+}
+
+
+.card button{
+height: 25px;
+border-radius: 67px;
+width: 140px;
+border: none;
+background-color: #2AD200;
+margin-left: 200px;
+margin-top: 13px;
+
+}
+.card{
+    display: flex;
+margin-left: 300px;
+gap: 100px;
+position: relative;
+top: 50px;
+
+}
+
+.card h5{
+    font-weight: 400;
+    font-size: 16px;
+color: #222222;
+  position: relative;
+   left: 80px;
+   top: 10px;
+
+}
+.card h4{
+      font-weight: 400;
+    font-size: 36px;
+  margin-left: 200px;
+
+}
+
+.card h3{
+        font-weight: 400;
+    font-size: 18px;
+position: relative;
+left: 430px;
+top: -15px;
+}
+.i1 img{
+    position: relative;
+    left: 290px;
+}
+
+nav hr{
+    margin-top: 60px;
+}
+
+.i img{
+    margin-top: 6px;
+}
+
+.i2 {
+    position: relative;
+    left: 10px;
+}
+
+.btn{
+    border-radius: 61px;
+    width: 324px;
+    height: 72px;
+background-color: #45C436;
+margin-left: 360px;
+margin-top: 60px;
+}
+
+.card1 h1{
+    font-weight: 600;
+    font-size: 56px;
+margin-top: -300px;
+margin-left: 360px;
+}
+
+.card1 h2{
+    margin-left: 360px;
+    margin-top: 8px;
+     font-weight: 400;
+    font-size: 34px;
+
+}
+
+.i7{
+   margin-top: 28px;
+    margin-left: 360px;
+}
+
+.card1 h4{
+    margin-left: 430px;
+    margin-top: -43px;
+      font-weight: 400;
+    font-size: 18px;
+}
+.card1 h4:hover{
+     color: #2AD200;
+}
+
+.card1 h1:hover{
+   color: #2AD200;
+ 
+}
+
+.i6 {
+    position: relative;
+    top: 350px;
+    left: 80px;
+}
+
+.btn h5{
+    margin-left: 40px;
+    position: relative;
+    top: 15px;
+    color: white;
+}
+.btn img{
+    margin-left: 140px;
+    margin-top: -90px;
+}
+.i3{
+    margin-left: 900px;
+    position: relative;
+    top: -400px;
+   
+}
+
+.i4{
+    position: relative;
+    top: -450px;
+    right: 560px;
+}
+
+.i5{
+    position: relative;
+    top: -400px;
+    right: 400px;
+}
+
+.card1 p{
+    position: relative;
+    top: -700px;
+    left: 1580px;
+       font-weight: 600;
+    font-size: 18px;
+
+}
+
+section h1{
+text-align: center;
+    font-weight: 600;
+    font-size: 46px;
+margin-top: 100px;
+}
+
+/* card2 */
+.card2{
+    width: 370px;
+    height: 591px;
+    background-color: white;
+ box-shadow: 4px 4px 4px 4px #00000021;
+border-radius: 12px;
+}
+
+.card2 button{
+    border-radius: 126px;
+    width: 230px;
+    height: 75px;
+background-color: #45C436;
+color: white;
+border: none;
+margin-left: 70px;
+margin-top: 30px;
+}
+
+.card2 h2{
+      font-weight: 400;
+    font-size: 26px;
+ text-align: center;
+ position: relative;
+ top: 20px;
+}
+
+.card2 hr{
+    margin-top: 40px;
+}
+
+.card2 img{
+    margin-top: 40px;
+    margin-left: 35px;
+}
+
+.card2 del{
+       font-weight: 400;
+    font-size: 18px;
+margin-left: 140px;
+position: relative;
+top: 25px;
+}
+
+.card2 h3{
+          font-weight: 600;
+    font-size: 28px;
+text-align: center;
+margin-top: 40px;
+color: #2AD200;
+}
+/* card2 */
+
+
+/* card3 */
+.card3{
+    width: 370px;
+    height: 591px;
+background-color: white;
+ box-shadow: 4px 4px 4px 4px #00000021;
+border-radius: 12px;
+}
+
+.card3 button{
+    border-radius: 126px;
+    width: 230px;
+    height: 75px;
+background-color: #45C436;
+color: white;
+border: none;
+margin-left: 70px;
+margin-top: 30px;
+}
+
+.card3 h2{
+      font-weight: 400;
+    font-size: 26px;
+ text-align: center;
+ position: relative;
+ top: 20px;
+}
+
+.card3 hr{
+    margin-top: 40px;
+}
+
+.card3 img{
+    margin-top: 40px;
+    margin-left: 35px;
+}
+
+.card3 del{
+       font-weight: 400;
+    font-size: 18px;
+margin-left: 140px;
+position: relative;
+top: 25px;
+}
+
+.card3 h3{
+          font-weight: 600;
+    font-size: 28px;
+text-align: center;
+margin-top: 40px;
+color: #2AD200;
+}
+/* card3 */
+
+/* card4 */
+.card4{
+    width: 370px;
+    height: 591px;
+background-color: white;
+border-radius: 12px;
+ box-shadow: 4px 4px 4px 4px #00000021;
+}
+
+.card4 button{
+    border-radius: 126px;
+    width: 230px;
+    height: 75px;
+background-color: #45C436;
+color: white;
+border: none;
+margin-left: 70px;
+margin-top: 30px;
+}
+
+.card4 h2{
+      font-weight: 400;
+    font-size: 26px;
+ text-align: center;
+ position: relative;
+ top: 20px;
+}
+
+.card4 hr{
+    margin-top: 40px;
+}
+
+.card4 img{
+    margin-top: 40px;
+    margin-left: 35px;
+}
+
+.card4 del{
+       font-weight: 400;
+    font-size: 18px;
+margin-left: 140px;
+position: relative;
+top: 25px;
+}
+
+.card4 h3{
+          font-weight: 600;
+    font-size: 28px;
+text-align: center;
+margin-top: 40px;
+color: #2AD200;
+}
+/* card4 */
+
+.container{
+    display: flex;
+   margin-left: 460px;
+   gap: 50px;
+   margin-top: 100px;
+}
+
+.card5{
+    text-align: center;
+    margin-top: 200px;
+}
+
+.card5 h2{
+            font-weight: 600;
+    font-size: 46px;
+ 
+}
+
+.card5 p{
+              font-weight: 400;
+    font-size: 26px;
+    margin-top: 8px;
+}
+
+.card6{
+    width: 1600px;
+    height: 597px;
+    border-radius: 12px;
+    background-color: white;
+    margin-left: 220px;
+    margin-top: 100px;
+ box-shadow: 4px 4px 4px 4px #00000021;
+}
+
+.tic{
+    width: 150px;
+    height: 13px;
+background-color: #2AD200;
+border-radius: 89px;
+
+}
+
+.tic1{
+    width: 150px;
+    height: 13px;
+border-radius: 89px;
+border-color: #C9C9C9;
+background-color: none;
+box-shadow: 2px 2px 2px 2px #C9C9C9;
+}
+
+.tic2{
+    width: 150px;
+    height: 13px;
+border-radius: 89px;
+border-color: #cabfbf;
+background-color: none;
+box-shadow: 2px 2px 2px 2px #C9C9C9;
+
+}
+
+.tic3{
+    width: 150px;
+    height: 13px;
+border-radius: 89px;
+border-color: #C9C9C9;
+background-color: none;
+box-shadow: 2px 2px 2px 2px #C9C9C9;
+
+}
+
+.tics{
+    display: flex;
+    margin-left: 100px;
+    gap: 40px;
+    position: relative;
+    top: 60px;
+}
+/* cart */
+.cart{
+    width: 160px;
+    height: 160px;
+background-color: none;
+border: 1px  solid  #ACA99F;
+border-radius: 9px;
+}
+.cart img{
+    position: relative;
+    top: 20px;
+    left: 40px;
+}
+
+.cart h4{
+    text-align: center;
+    font-weight: 400;
+    font-size: 18px;
+margin-top: 25px;
+}
+/* cart */
+
+/* cart1 */
+.cart1{
+    width: 160px;
+    height: 160px;
+background-color: none;
+border: 1px  solid  #ACA99F;
+border-radius: 9px;
+}
+.cart1 img{
+    position: relative;
+    top: 20px;
+    left: 40px;
+}
+
+.cart1 h4{
+    text-align: center;
+    font-weight: 400;
+    font-size: 18px;
+margin-top: 25px;
+}
+/* cart1 */
+
+/* cart2 */
+.cart2{
+    width: 160px;
+    height: 160px;
+background-color: none;
+border: 1px  solid  #ACA99F;
+border-radius: 9px;
+}
+.cart2 img{
+    position: relative;
+    top: 20px;
+    left: 40px;
+}
+
+.cart2 h4{
+    text-align: center;
+    font-weight: 400;
+    font-size: 18px;
+margin-top: 25px;
+}
+/* cart2 */
+
+/* cart3 */
+.cart3{
+    width: 160px;
+    height: 160px;
+background-color: none;
+border: 1px  solid  #ACA99F;
+border-radius: 9px;
+}
+.cart3 img{
+    position: relative;
+    top: 20px;
+    left: 40px;
+}
+
+.cart3 h4{
+    text-align: center;
+    font-weight: 400;
+    font-size: 18px;
+margin-top: 25px;
+}
+/* cart3 */
+
+.card6 button{
+    width: 227px;
+    height: 72px;
+    border-radius: 126px;
+    background-color: #2AD200;
+    border: none;
+    color: white;
+    margin-left: 370px;
+    margin-top: 40px;
+}
+
+.carts{
+    display: flex;
+    margin-left: 100px;
+    gap: 40px;
+    margin-top: 60px;
+}
+
+.text h4{
+    margin-left: 400px;
+    margin-top: 120px;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.text h2{
+    margin-left: 260px;
+    margin-top: 10px;
+     font-weight: 600;
+    font-size: 34px;
+
+}
+
+.im{
+    margin-left: 1100px;
+    margin-top: -490px;
+}
+
+.im1{
+    width: 320px;
+    height: 226px;
+background-color: whitesmoke;
+box-shadow: 2px 2px 2px 2px #00000017;
+border-radius: 9px;
+position: relative;
+left: 1130px;
+top: -220px;
+
+}
+
+.im1 button{
+    border-radius: 9px;
+    width: 114px;
+    height: 44px;
+    background: none;
+    border: 1px solid #2AD200;
+    color: #45C436;
+    margin-left: 20px;
+    position: relative;
+    top: -39px;
+}
+
+.im1 h2{
+    font-weight: 600;
+    font-size: 26px;
+position: relative;
+top: 15px;
+left: 20px;
+}
+
+.im1 img{
+margin-left: 26px;
+margin-top: 20px;
+}
+
+.im1 p{
+     font-weight: 300;
+    font-size: 16px;
+  margin-top: -24px;
+margin-left: 20px;
+}
+
+.cart4 h2{
+    text-align: center;
+       font-weight: 600;
+    font-size: 46px;
+margin-top: 200px;
+}
+
+.btn1 button{
+    width: 118px;
+    height: 52px;
+border: none;
+border-radius: 124px;
+background-color: #F7F7F7;
+color: #5a5a5a;
+}
+
+.btn2 button{
+    width: 223px;
+    height: 52px;
+border: none;
+border-radius: 124px;
+background-color: #2AD200;
+color: white;
+}
+
+.btn3 button{
+    width: 190px;
+    height: 52px;
+border: none;
+border-radius: 124px;
+background-color: #2AD200;
+color: white;
+}
+
+.btns{
+    display: flex;
+    margin-left: 400px;
+    margin-top: 100px;
+    gap: 30px;
+}
+
+.btns h4{
+    margin-top: 17px;
+}
+
+.container1{
+    display: flex;
+    margin-left: 400px;
+    margin-top: 50px;
+}
+
+.container2{
+    display: flex;
+    margin-left: 400px;
+   margin-top: -4px;
+}
+
+.container3{
+    display: flex;
+    margin-left: 400px;
+    margin-top: -4px;
+}
+
+.container4{
+    display: flex;
+    margin-left: 400px;
+   margin-top: -4px;
+}
+
+.cart5 button{
+    border-radius: 61px;
+    width: 227px;
+    height: 72px;
+border: none;
+background-color: #2AD200;
+color: white;
+margin-left: 900px;
+margin-top: 70px;
+}
+
+.cart6{
+    background-image: url(./images/Group\ 13.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 2070px;
+    height: 698px;
+    margin-top: 100px;
+}
+
+.img1{
+    margin-left: 360px;
+    position: relative;
+    top: -140px;
+}
+
+.img2{
+    position: relative;
+    left: -370px;
+}
+
+.bt1 button{
+    width: 233px;
+    height: 54.5px;
+border-radius: 9px;
+border: none;
+background-color: #2AD200;
+color: white;
+position: relative;
+top: -230px;
+left: 480px;
+
+}
+
+.bt2 button{
+        width: 299px;
+    height: 55px;
+border-radius: 9px;
+border: none;
+background-color: #FFD25A;
+position: relative;
+top: -230px;
+left: 450px;
+
+}
+
+.bt3 button{
+            width: 278px;
+    height: 98px;
+border-radius: 9px;
+border: none;
+background-color: white;
+box-shadow: 2px 2px 2px 2px #C9C9C9;
+position: relative;
+top: -200px;
+left: 460px;
+}
+
+
+
+.cart6 h2{
+    font-weight: 600;
+    font-size: 46px;
+margin-left: 1200px;
+margin-top: -700px;
+}
+
+.cart6 h3{
+      font-weight: 400;
+    font-size: 34px;
+margin-left: 1100px;
+margin-top: 20px;
+}
+
+
+.text1{
+    border-radius: 9px;
+    width: 370px;
+    height: 149px;
+background-color: white;
+border: 1px solid #2AD200;
+margin-left: 850px;
+margin-top: 50px;
+}
+
+.text1 p{
+     font-weight: 400;
+    font-size: 18px;
+position: relative;
+left: 30px;
+top: 50px;
+}
+
+.text1 img{
+    margin-left: 170px;
+    margin-top: -50px;
+}
+
+
+.text2{
+    border-radius: 9px;
+    width: 370px;
+    height: 149px;
+background-color: white;
+border: 1px solid #2AD200;
+margin-left: 850px;
+margin-top: 50px;
+}
+
+.text2 p{
+     font-weight: 400;
+    font-size: 18px;
+position: relative;
+left: 30px;
+top: 50px;
+}
+
+.text2 img{
+    margin-left: 180px;
+    margin-top: -70px;
+}
+
+
+.text3{
+    border-radius: 9px;
+    width: 370px;
+    height: 149px;
+background-color: white;
+border: 1px solid #2AD200;
+margin-left: 1300px;
+margin-top: -350px;
+}
+
+.text3 p{
+     font-weight: 400;
+    font-size: 18px;
+position: relative;
+left: 30px;
+top: 50px;
+}
+
+.text3 img{
+    margin-left: 170px;
+    margin-top: -60px;
+}
+
+
+.text4{
+    border-radius: 9px;
+    width: 370px;
+    height: 149px;
+background-color: white;
+border: 1px solid #2AD200;
+margin-left: 1300px;
+margin-top: 50px;
+}
+
+.text4 p{
+     font-weight: 400;
+    font-size: 18px;
+position: relative;
+left: 30px;
+top: 50px;
+}
+
+.text4 img{
+    margin-left: 170px;
+    margin-top: -70px;
+}
+
+.text5{
+    width: 1,920px;
+    height: 311px;
+background-color: #2AD200;
+margin-top: 100px;
+}
+
+.text5 h1{
+    font-weight: 600;
+    font-size: 46px;
+color: white;
+position: relative;
+left: 300px;
+top: 30px;
+}
+
+.texd{
+    display: flex;
+    color: white;
+    margin-left: 300px;
+    gap: 100px;
+    margin-top: 60px;
+}
+
+.texd1{
+    display: flex;
+    color: white;
+    margin-left: 300px;
+    gap: 90px;
+    margin-top: 50px;
+}
+
+.text5 img{
+    margin-left: 1170px;
+    margin-top: -260px;
+}
+
+.texd2{
+    background-image: url(./images/kevin-bhagat-343433\ 1.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 1,920px;
+    height: 938px;
+margin-top: 200px;
+}
+
+.texd3{
+    width: 441px;
+    height: 530px;
+background-color: white;
+box-shadow: 2px 2px 2px 2px #C9C9C9;
+border-radius: 9px;
+position: relative;
+left: 30px;
+}
+
+.texd4{
+    width: 355px;
+    height: 72px;
+background-color:#F2F2F2 ;
+border-radius: 61px;
+
+}
+
+.texd5{
+    width: 355px;
+    height: 72px;
+background-color: #F2F2F2;
+border-radius: 61px;
+}
+
+.texd6 button{
+    width: 355px;
+    height: 72px;
+background-color: #2AD200;
+border-radius: 61px;
+border: none;
+color: white;
+}
+
+.texd2 h1{
+    font-weight: 600;
+    font-size: 56px;
+text-align: center;
+position: relative;
+top: 100px;
+}
+
+.texd2 h1:hover{
+    color: #2AD200;
+}
+
+.texd3 h2{
+     font-weight: 600;
+    font-size: 34px;
+text-align: center;
+position: relative;
+top: 50px;
+}
+
+.texd3 p{
+       font-weight: 400;
+    font-size: 18px;
+text-align: center;
+margin-top: 70px;
+}
+
+.texd4 p{
+    color: #C5C5C5;
+   margin-top: 10px;
+   margin-left: -30px;
+}
+
+.texd4 img{
+    position: relative;
+    left: -660px;
+    top: 30px;
+}
+
+.texd5 p{
+    color: #C5C5C5;
+    position: relative;
+   top: -60px;
+   left: -10px;
+}
+
+.texd5 img{
+    position: relative;
+left: -660px;
+    top: 30px;
+}
+
+.texd6{
+  margin-top: 15px;
+    margin-left: 30px;
+}
+
+.texd4{
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.texd5{
+    margin-top: 15px;
+    margin-left: 30px;
+}
+
+.texd2 h5{
+    font-weight: 400;
+    font-size: 12px;
+margin-left: 40px;
+margin-top: 30px;
+}
+
+.texd3{
+margin-left: 500px;
+margin-top: 200px;
+}
+
+.texd2 img{
+    margin-left: 700px;
+    margin-top: -570px;
+}
+
+.text6{
+    display: flex;
+    margin-left: 400px;
+    gap: 200px;
+    margin-top: 200px;
+}
+
+.text6 h3{
+    margin-left: 40px;
+    margin-top: -25px;
+    font-weight: 400;
+    font-size: 24px;
+
+}
+
+.img3 img{
+   margin-top: 20px;
+}
+
+.img3 h4{
+    margin-left: 30px;
+    margin-top: -20px;
+    font-weight: 400;
+    font-size: 16px;
+
+}
+
+.img4 h4{
+    margin-left: 30px;
+    margin-top: -23px;
+ font-weight: 400;
+    font-size: 16px;
+}
+
+.img4 img{
+    margin-top: 20px;
+}
+
+.text6 h5{
+    font-weight: 400;
+    font-size: 16px;
+    margin-top: 30px;
+}
+
+.text6 h6{
+    margin-left: -30px;
+    margin-top: 130px;
+      font-weight: 400;
+    font-size: 16px;
+
+}
